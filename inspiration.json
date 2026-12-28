@@ -1,0 +1,114 @@
+{
+  "items": [
+    {
+      "id": "pin-298152437849332374",
+      "title": "灰格小屋零钱包",
+      "category": "贴布绣 · 小包",
+      "note": "参考灰格布和小屋屋顶颜色搭配。（配色示意，实际作品见原帖。）",
+      "source": "https://www.pinterest.com/pin/298152437849332374/",
+      "author": "Pinterest",
+      "image": "./assets/idea-2.svg",
+      "added_on": "2026-12-29"
+    },
+    {
+      "id": "pin-139048707236981596",
+      "title": "六边形拼布随身针线包",
+      "category": "几何拼布 · 花布配色",
+      "note": "参考六边形碎花布、针插与收纳小包。（配色示意，实际作品见原帖。）",
+      "source": "https://www.pinterest.com/pin/139048707236981596/",
+      "author": "Pinterest",
+      "image": "./assets/idea-5.svg",
+      "added_on": "2026-12-29"
+    },
+    {
+      "id": "maker-clover-house",
+      "title": "小屋贴布绣图样",
+      "category": "贴布绣",
+      "note": "日本 Clover 提供小屋贴布绣图样；可以参考图案布置。（配色示意，实际作品见原帖。）",
+      "source": "https://clover.co.jp/recipe/appliquemat_house",
+      "author": "Clover",
+      "image": "./assets/idea-2.svg",
+      "added_on": "2026-12-29"
+    },
+    {
+      "id": "maker-clover-hexagon",
+      "title": "六边形碎布拉链包",
+      "category": "几何拼布 · 小包",
+      "note": "日本 Clover 的拼布小包制作参考。（配色示意，实际作品见原帖。）",
+      "source": "https://clover.co.jp/recipe/one_patch01",
+      "author": "Clover",
+      "image": "./assets/idea-5.svg",
+      "added_on": "2026-12-29"
+    },
+    {
+      "id": "maker-nuno-floral",
+      "title": "六边形花朵拉链包",
+      "category": "小包 · 花布配色",
+      "note": "Sakura 的圆角拉链包制作图文，含花朵拼布和纸样。（配色示意，实际作品见原帖。）",
+      "source": "https://nuno.love/paxtutiwa-kupo-titukurikata",
+      "author": "Sakura",
+      "image": "./assets/idea-1.svg",
+      "added_on": "2026-12-29"
+    },
+    {
+      "id": "pin-4598175350534347328",
+      "title": "小花半圆包",
+      "category": "小包 · 花布配色",
+      "note": "用深浅不同的豆沙色碎花布，做小巧的半圆拉链包。可参考弧形包边和拼接方向。（配色示意图为原创设计；实际作品请查看原帖。）",
+      "source": "https://www.pinterest.com/pin/4598175350534347328/",
+      "image": "./assets/idea-1.svg",
+      "author": "Pinterest",
+      "added_on": "2026-12-26"
+    },
+    {
+      "id": "pin-98516310598707591",
+      "title": "小屋花园口金包",
+      "category": "贴布绣 · 小包",
+      "note": "小房子、树和花丛组成山村风景。观察贴布绣叠层、窗框线条和口金包的弧形轮廓。（配色示意图为原创设计；实际作品请查看原帖。）",
+      "source": "https://www.pinterest.com/pin/98516310598707591/",
+      "image": "./assets/idea-2.svg",
+      "author": "Pinterest",
+      "added_on": "2026-12-26"
+    },
+    {
+      "id": "ig-DICXWbbh6sW",
+      "title": "花园贴布绣",
+      "category": "贴布绣",
+      "note": "粉色花瓣和绿色叶子由不同花色的布拼成。原作者展示了花园主题的拼布作品系列。（配色示意图为原创设计；实际作品请查看原帖。）",
+      "source": "https://www.instagram.com/reel/DICXWbbh6sW/",
+      "image": "./assets/idea-3.svg",
+      "author": "thevintagespool · Instagram",
+      "added_on": "2026-12-26"
+    },
+    {
+      "id": "pin-344384702773778300",
+      "title": "复古花布小包",
+      "category": "小包 · 花布配色",
+      "note": "用细碎花、格纹和条纹搭配，小包有立体的造型。（配色示意图为原创设计；实际作品请查看原帖。）",
+      "source": "https://www.pinterest.com/pin/344384702773778300/",
+      "image": "./assets/idea-4.svg",
+      "author": "Pinterest",
+      "added_on": "2026-12-26"
+    },
+    {
+      "id": "pin-649644315031345365",
+      "title": "茶棕几何拼布",
+      "category": "几何拼布 · 小包",
+      "note": "茶棕、咖啡和奶油色的几何小片组合，适合参考不同深浅布料的排列。（配色示意图为原创设计；实际作品请查看原帖。）",
+      "source": "https://www.pinterest.com/pin/649644315031345365/",
+      "image": "./assets/idea-5.svg",
+      "author": "Pinterest",
+      "added_on": "2026-12-26"
+    },
+    {
+      "id": "pin-4606971406206998400",
+      "title": "韩式彩色拼布",
+      "category": "几何拼布 · 小包",
+      "note": "蓝色包边衬托鲜明色块，小面积撞色很有精神。（配色示意图为原创设计；实际作品请查看原帖。）",
+      "source": "https://www.pinterest.com/pin/4606971406206998400/",
+      "image": "./assets/idea-6.svg",
+      "author": "Pinterest",
+      "added_on": "2026-12-26"
+    }
+  ]
+}

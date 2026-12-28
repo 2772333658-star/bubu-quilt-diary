@@ -1,0 +1,1 @@
+{"name": "布布日记", "short_name": "布布日记", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f0ebfa", "theme_color": "#f0ebfa", "icons": [{"src": "./icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
